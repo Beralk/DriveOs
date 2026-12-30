@@ -1,0 +1,12 @@
+DriveOS 0.1.0
+
+Included artifacts:
+- Flutter source project for Android + Windows
+- Native Android launch bridge
+- Standalone browser preview (preview.html)
+
+Build status in this environment:
+- APK: NOT BUILT (Flutter SDK and Android SDK are not installed)
+- Windows EXE: NOT BUILT (Flutter SDK and Windows desktop build toolchain are not installed)
+
+See README.md for build commands and prerequisites.
